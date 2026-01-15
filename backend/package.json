@@ -1,0 +1,22 @@
+{
+  "name": "hotel-playa-backend",
+  "version": "1.0.0",
+  "description": "Backend for Hotel Playa",
+  "main": "src/infrastructure/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/infrastructure/server.js",
+    "dev": "nodemon src/infrastructure/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
